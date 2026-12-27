@@ -1,0 +1,19 @@
+; Exemplo: apoio para celular (arquivo demonstrativo)
+G21
+G90
+M82
+M104 S205
+M140 S60
+G28
+G92 E0
+G1 Z0.2 F1200
+G1 X20 Y40 E1
+G1 X80 Y40 E2
+G1 X80 Y70 E3
+G1 X20 Y70 E4
+G1 X20 Y40 E5
+G92 E0
+M104 S0
+M140 S0
+G28 X Y
+M84

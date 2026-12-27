@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1ea">
+  <title>G-code Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="G-code Library início">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span>G-code Library</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Arquivos prontos para impressão</p>
+      <h1>Sua biblioteca de G-code</h1>
+      <p class="subtitle">Encontre, visualize e baixe arquivos para sua impressora 3D.</p>
+
+      <label class="search" for="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.15a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <input id="search" type="search" placeholder="Buscar arquivos..." autocomplete="off">
+      </label>
+    </section>
+
+    <section class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <h2 id="library-title">Arquivos</h2>
+        <span id="result-count">0 arquivos</span>
+      </div>
+
+      <div class="filters" id="filters" aria-label="Filtrar por categoria">
+        <button class="filter active" data-category="Todos" type="button">Todos</button>
+        <button class="filter" data-category="Teste" type="button">Teste</button>
+        <button class="filter" data-category="Utilidade" type="button">Utilidade</button>
+        <button class="filter" data-category="Decoração" type="button">Decoração</button>
+      </div>
+
+      <div class="grid" id="file-grid"></div>
+      <p class="empty" id="empty" hidden>Nenhum arquivo encontrado.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>G-code Library · Configure o perfil da impressora antes de imprimir.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+; Exemplo: vaso geometrico (arquivo demonstrativo)
+G21
+G90
+M82
+M104 S210
+M140 S60
+G28
+G92 E0
+G1 Z0.2 F1200
+G1 X50 Y30 E1
+G1 X70 Y50 E2
+G1 X50 Y70 E3
+G1 X30 Y50 E4
+G1 X50 Y30 E5
+G92 E0
+M104 S0
+M140 S0
+G28 X Y
+M84

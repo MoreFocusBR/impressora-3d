@@ -1,0 +1,19 @@
+; Exemplo: Benchy simplificado (arquivo demonstrativo)
+G21
+G90
+M82
+M104 S205
+M140 S60
+G28
+G92 E0
+G1 Z0.2 F1200
+G1 X30 Y30 E1 F1200
+G1 X70 Y30 E2
+G1 X70 Y70 E3
+G1 X30 Y70 E4
+G1 X30 Y30 E5
+G92 E0
+M104 S0
+M140 S0
+G28 X Y
+M84
